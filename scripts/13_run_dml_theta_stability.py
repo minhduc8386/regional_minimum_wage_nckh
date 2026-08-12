@@ -478,12 +478,12 @@ def write_summary(
     lines: list[str] = []
     lines.append("# DML Results Summary")
     lines.append("")
-    lines.append("## 1. Mục Tiêu")
+    lines.append("## 1. Purpose")
     lines.append("")
     lines.append(
-        "DML được chạy như một robustness/flexible-control exercise sau baseline OLS/FE/TWFE. "
-        "Mục tiêu là kiểm tra theta có ổn định khi kiểm soát linh hoạt các nuisance functions hay không, "
-        "không phải chứng minh tác động nhân quả."
+        "DML is used as a flexible-control robustness exercise after the baseline OLS, fixed-effects, "
+        "and two-way fixed-effects (TWFE) models. Its purpose is to assess whether theta remains stable "
+        "when the nuisance functions are estimated flexibly, not to establish a causal effect."
     )
     lines.append("")
     lines.append("## 2. Specification")
@@ -507,46 +507,51 @@ def write_summary(
             f"{row.interpretation}"
         )
     lines.append("")
-    lines.append("## 4. So Sánh Với Baseline Two-way FE")
+    lines.append("## 4. Comparison With the Baseline TWFE Model")
     lines.append("")
     for row in comparison.itertuples(index=False):
-        same_sign = "cùng dấu" if bool(row.same_sign_as_twfe) else "khác dấu"
+        sign_comparison = "the same sign" if bool(row.same_sign_as_twfe) else "opposite signs"
         lines.append(
             f"- `{row.treatment}`: DML theta_mean = `{format_float(row.theta_mean)}`, "
-            f"two-way FE coefficient = `{format_float(row.twfe_coefficient)}`; "
-            f"DML {same_sign} với two-way FE. "
-            f"TWFE p-value = `{format_float(row.twfe_p_value)}`."
+            f"while the TWFE coefficient is `{format_float(row.twfe_coefficient)}`; "
+            f"the estimates have {sign_comparison}. "
+            f"The TWFE p-value is `{format_float(row.twfe_p_value)}`."
         )
     lines.append("")
     lines.append(
-        "So sánh này chỉ mang tính định hướng vì DML main specification kiểm soát year dummies và W linh hoạt, "
-        "nhưng không đưa province dummies vào nuisance functions. Two-way FE vẫn là benchmark kinh tế lượng truyền thống."
+        "This comparison is diagnostic rather than definitive because the main DML specification flexibly "
+        "controls for W and year indicators but does not include province indicators in the nuisance functions. "
+        "TWFE remains the main conventional panel-data benchmark."
     )
     lines.append("")
-    lines.append("## 5. Diễn Giải Thận Trọng")
+    lines.append("## 5. Cautious Interpretation")
     lines.append("")
     if bool(stability["stable_sign"].all()):
         lines.append(
-            "Các theta có dấu tương đối ổn định trong bảng stability. Tuy nhiên, cần kiểm tra confidence interval, "
-            "p-value và độ nhạy theo learner/seed/fold trước khi xem đây là bằng chứng gợi ý."
+            "The theta estimates have relatively stable signs in the stability table. Confidence intervals, "
+            "p-values, and sensitivity across learners, seeds, and folds must nevertheless be considered before "
+            "treating the pattern as suggestive evidence."
         )
     else:
         lines.append(
-            "Một số theta chưa ổn định về dấu hoặc độ lớn giữa learners/seeds. Điều này cho thấy dữ liệu hiện tại "
-            "chưa cung cấp bằng chứng đủ mạnh để dùng DML đưa ra kết luận chắc chắn."
+            "Some theta estimates are unstable in sign or magnitude across learners and seeds. The current data "
+            "therefore do not provide sufficiently strong evidence for a definitive conclusion based on DML."
         )
     if float(stability["share_ci_contains_zero"].mean()) > 0:
         lines.append(
-            "Một số confidence intervals chứa 0, vì vậy bằng chứng thống kê về theta chưa đồng nhất giữa các specification DML."
+            "Some confidence intervals include zero, so the statistical evidence is not consistent across DML specifications."
         )
     lines.append("")
     lines.append(
-        "DML cung cấp kiểm tra bổ sung về tính ổn định của theta sau khi kiểm soát linh hoạt các quan hệ phi tuyến. "
-        "Kết quả cần diễn giải thận trọng do hạn chế identification, dữ liệu aggregate province-year, "
-        "và province-level wage-region approximation."
+        "DML provides an additional assessment of theta stability after flexibly controlling for nonlinear nuisance "
+        "relationships. The results require cautious interpretation because identification remains limited, the data "
+        "are aggregated at the province-year level, and wage-region exposure is approximated at the province level."
     )
     lines.append("")
-    lines.append("Không diễn giải các kết quả này như bằng chứng DML chứng minh lương tối thiểu gây ra thay đổi informal employment.")
+    lines.append(
+        "These results should not be interpreted as evidence that DML establishes a causal effect of minimum wages "
+        "on informal employment."
+    )
     lines.append("")
     lines.append("## 6. Output Files")
     lines.append("")

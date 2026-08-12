@@ -1,8 +1,8 @@
 # DML Results Summary
 
-## 1. Mục Tiêu
+## 1. Purpose
 
-DML được chạy như một robustness/flexible-control exercise sau baseline OLS/FE/TWFE. Mục tiêu là kiểm tra theta có ổn định khi kiểm soát linh hoạt các nuisance functions hay không, không phải chứng minh tác động nhân quả.
+DML is used as a flexible-control robustness exercise after the baseline OLS, fixed-effects, and two-way fixed-effects (TWFE) models. Its purpose is to assess whether theta remains stable when the nuisance functions are estimated flexibly, not to establish a causal effect.
 
 ## 2. Specification
 
@@ -20,22 +20,22 @@ DML được chạy như một robustness/flexible-control exercise sau baseline
 - `log_real_min_wage`: theta_mean = `-33.3366`, theta_std = `12.3548`, share_positive = `0.00`, share_ci_contains_zero = `0.22`. Theta is relatively stable across learners/seeds, but remains a robustness check, not causal proof.
 - `min_wage_growth`: theta_mean = `-67.9913`, theta_std = `59.4457`, share_positive = `0.11`, share_ci_contains_zero = `1.00`. Theta changes sign across learners/seeds; treat as unstable exploratory evidence.
 
-## 4. So Sánh Với Baseline Two-way FE
+## 4. Comparison With the Baseline TWFE Model
 
-- `real_min_wage`: DML theta_mean = `-1.014e-05`, two-way FE coefficient = `3.688e-06`; DML khác dấu với two-way FE. TWFE p-value = `0.0481`.
-- `log_real_min_wage`: DML theta_mean = `-33.3366`, two-way FE coefficient = `13.3251`; DML khác dấu với two-way FE. TWFE p-value = `0.0375`.
-- `min_wage_growth`: DML theta_mean = `-67.9913`, two-way FE coefficient = `-18.1496`; DML cùng dấu với two-way FE. TWFE p-value = `0.7656`.
+- `real_min_wage`: DML theta_mean = `-1.014e-05`, while the TWFE coefficient is `3.688e-06`; the estimates have opposite signs. The TWFE p-value is `0.0481`.
+- `log_real_min_wage`: DML theta_mean = `-33.3366`, while the TWFE coefficient is `13.3251`; the estimates have opposite signs. The TWFE p-value is `0.0375`.
+- `min_wage_growth`: DML theta_mean = `-67.9913`, while the TWFE coefficient is `-18.1496`; the estimates have the same sign. The TWFE p-value is `0.7656`.
 
-So sánh này chỉ mang tính định hướng vì DML main specification kiểm soát year dummies và W linh hoạt, nhưng không đưa province dummies vào nuisance functions. Two-way FE vẫn là benchmark kinh tế lượng truyền thống.
+This comparison is diagnostic rather than definitive because the main DML specification flexibly controls for W and year indicators but does not include province indicators in the nuisance functions. TWFE remains the main conventional panel-data benchmark.
 
-## 5. Diễn Giải Thận Trọng
+## 5. Cautious Interpretation
 
-Một số theta chưa ổn định về dấu hoặc độ lớn giữa learners/seeds. Điều này cho thấy dữ liệu hiện tại chưa cung cấp bằng chứng đủ mạnh để dùng DML đưa ra kết luận chắc chắn.
-Một số confidence intervals chứa 0, vì vậy bằng chứng thống kê về theta chưa đồng nhất giữa các specification DML.
+Some theta estimates are unstable in sign or magnitude across learners and seeds. The current data therefore do not provide sufficiently strong evidence for a definitive conclusion based on DML.
+Some confidence intervals include zero, so the statistical evidence is not consistent across DML specifications.
 
-DML cung cấp kiểm tra bổ sung về tính ổn định của theta sau khi kiểm soát linh hoạt các quan hệ phi tuyến. Kết quả cần diễn giải thận trọng do hạn chế identification, dữ liệu aggregate province-year, và province-level wage-region approximation.
+DML provides an additional assessment of theta stability after flexibly controlling for nonlinear nuisance relationships. The results require cautious interpretation because identification remains limited, the data are aggregated at the province-year level, and wage-region exposure is approximated at the province level.
 
-Không diễn giải các kết quả này như bằng chứng DML chứng minh lương tối thiểu gây ra thay đổi informal employment.
+These results should not be interpreted as evidence that DML establishes a causal effect of minimum wages on informal employment.
 
 ## 6. Output Files
 

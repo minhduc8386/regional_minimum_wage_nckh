@@ -46,5 +46,5 @@ Relative to prior work, this project contributes recent aggregate evidence on Vi
 - `reports/literature_review/main_paper_evaluation.md`
 - `reports/literature_review/delcarpio_paper_evaluation.md`
 - `reports/literature_review/literature_matrix_summary.md`
-- `reports/literature_review/research_gap_updated.md`
+- `reports/literature_review/research_gap.md`
 

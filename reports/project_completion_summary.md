@@ -65,7 +65,7 @@ Completed literature outputs:
 | `reports/literature_review/delcarpio_paper_evaluation.md` | OK |
 | `reports/literature_review/literature_matrix_minimum_wage.csv` | OK |
 | `reports/literature_review/literature_matrix_summary.md` | OK |
-| `reports/literature_review/research_gap_updated.md` | OK |
+| `reports/literature_review/research_gap.md` | OK |
 | `reports/literature_review/backtest_feasibility_perez2020.md` | OK |
 
 Current literature positioning:
@@ -179,7 +179,6 @@ Completed outputs:
 
 | output | status |
 |---|---|
-| `reports/decision_note_dml.md` | OK |
 | `scripts/13_run_dml_theta_stability.py` | OK |
 | `reports/tables/dml_main_results.csv` | OK |
 | `reports/tables/dml_theta_stability.csv` | OK |
