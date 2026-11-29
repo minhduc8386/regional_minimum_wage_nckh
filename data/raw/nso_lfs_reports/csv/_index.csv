@@ -1,0 +1,108 @@
+﻿report,file,table_id,title,page_from,page_to,n_rows,n_value_cols,column_names,rows_with_missing_values,header_text_pdf
+lfs_2019,lfs_2019/01_bieu_a.csv,Biểu A,Biểu A: Một số chỉ tiêu chủ yếu của thị trường lao động,9,12,141,4,named,0,
+lfs_2019,lfs_2019/02_bieu_b.csv,Biểu B,"Biểu B: Một số chỉ tiêu chủ yếu của thị trường lao động theo quý, năm 2019",13,15,71,4,named,0,Chỉ tiêu | Quý 1 | Quý 2 | Quý 3 | Quý 4
+lfs_2019,lfs_2019/03_bieu_1_1.csv,Biểu 1.1,"Biểu 1.1: Số lượng và phân bố lực lượng lao động, năm 2019",17,17,12,5,named,0,(Nghìn người) | Tổng số | Nam | Nữ
+lfs_2019,lfs_2019/04_bieu_1_2.csv,Biểu 1.2,"Biểu 1.2: Tỷ lệ tham gia lực lượng lao động, năm 2019",18,18,12,4,named,0,
+lfs_2019,lfs_2019/05_bieu_1_3.csv,Biểu 1.3,"Biểu 1.3: Tỷ lệ tham gia lực lượng lao động chia theo quý, năm 2019",19,19,14,4,named,0,Nơi cư trú/vùng | Quý 1 | Quý 2 | Quý 3 | Quý 4
+lfs_2019,lfs_2019/06_bieu_1_4.csv,Biểu 1.4,"Biểu 1.4: Tỷ lệ lực lượng lao động đã qua đào tạo, năm 2019",21,21,14,5,named,0,nghề | cấp | đẳng | trở lên
+lfs_2019,lfs_2019/07_bieu_1_5.csv,Biểu 1.5,"Biểu 1.5: Số lượng và phân bố lực lượng lao động thanh niên, năm 2019",22,22,12,7,named,0,số | số
+lfs_2019,lfs_2019/08_bieu_1_6.csv,Biểu 1.6,"Biểu 1.6: Tỷ lệ tham gia lực lượng lao động thanh niên, năm 2019",23,23,12,4,named,0,
+lfs_2019,lfs_2019/09_bieu_2_1.csv,Biểu 2.1,Biểu 2.1: Tỷ trọng lao động có việc làm và tỷ số việc làm trên dân số 15 tuổi trở lên,24,24,12,8,named,0,Chung | Nam | Nữ | % Nữ | Quý 1 | Quý 2 | Quý 3 | Quý 4
+lfs_2019,lfs_2019/10_bieu_2_2.csv,Biểu 2.2,"Biểu 2.2: Tỷ lệ lao động có việc làm đã qua đào tạo, năm 2019",25,25,14,5,named,0,nghề | cấp | đẳng | trở lên
+lfs_2019,lfs_2019/11_bieu_2_3.csv,Biểu 2.3,"Biểu 2.3: Cơ cấu lao động có việc làm theo trình độ học vấn và giới tính, năm 2019",26,26,7,4,named,0,Trình độ học vấn | Tổng số | Nam | Nữ | % Nữ
+lfs_2019,lfs_2019/12_bieu_2_4.csv,Biểu 2.4,"Biểu 2.4: Số lượng và cơ cấu nghề nghiệp của lao động có việc làm, năm 2019",26,26,11,5,named,0,(Nghìn người) | Tổng số | Nam | Nữ
+lfs_2019,lfs_2019/13_bieu_2_5.csv,Biểu 2.5,"Biểu 2.5: Cơ cấu lao động đang làm việc theo 3 nhóm ngành kinh tế, thời kỳ 2000-2019",27,27,20,3,named,0,"Năm | Nông, lâm, thuỷ sản | Công nghiệp và xây dựng | Dịch vụ"
+lfs_2019,lfs_2019/14_bieu_2_6.csv,Biểu 2.6,"Biểu 2.6: Cơ cấu lao động theo vị thế việc làm, thời kỳ 2009-2019",29,29,7,6,named,1,
+lfs_2019,lfs_2019/15_bieu_2_7.csv,Biểu 2.7,"Biểu 2.7: Số lượng và phân bố phần trăm của thanh niên có việc làm, năm 2019",29,29,12,7,named,0,người) | Chung Nam | Nữ | Chung Nam | Nữ
+lfs_2019,lfs_2019/16_bieu_2_8.csv,Biểu 2.8,Biểu 2.8: Tỷ số việc làm trên dân số của thanh niên và tỷ số việc làm trên dân số của,30,30,12,6,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/17_bieu_2_9.csv,Biểu 2.9,"Biểu 2.9: Cơ cấu tuổi của lao động có việc làm chia theo vị thế việc làm, năm 2019",30,30,6,5,named,0,Vị thế việc làm | Tổng số | 15-24 tuổi | 25-54 tuổi | 55-59 tuổi | 60 tuổi trở lên
+lfs_2019,lfs_2019/18_bieu_2_10.csv,Biểu 2.10,"Biểu 2.10: Cơ cấu lao động thanh niên có việc làm theo vị thế làm việc, năm 2019",31,31,6,4,named,1,Loại hình kinh tế | Tổng số | Nam | Nữ | % Nữ
+lfs_2019,lfs_2019/19_bieu_3_1.csv,Biểu 3.1,"Biểu 3.1: Số lượng và phân bố lao động tự làm và lao động gia đình, năm 2019",31,32,16,7,named,0,
+lfs_2019,lfs_2019/20_bieu_3_2.csv,Biểu 3.2,Biểu 3.2: Số lượng và phân bố phần trăm số người làm công ăn lương,32,33,16,7,named,0,
+lfs_2019,lfs_2019/21_bieu_3_3.csv,Biểu 3.3,Biểu 3.3: Thu nhập từ việc làm bình quân/tháng của lao động làm công ăn lương chia,33,33,6,4,named,0,Tổng số | Nam | Nữ | tính (%)
+lfs_2019,lfs_2019/22_bieu_3_4.csv,Biểu 3.4,Biểu 3.4: Thu nhập từ việc làm bình quân/tháng của lao động làm công ăn lương chia,34,34,22,3,named,0,Tổng số | Nam | Nữ
+lfs_2019,lfs_2019/23_bieu_3_5.csv,Biểu 3.5,Biểu 3.5: Thu nhập từ việc làm bình quân/tháng của lao động làm công ăn lương chia,35,35,10,3,named,0,Tổng số | Nam | Nữ
+lfs_2019,lfs_2019/24_bieu_3_6.csv,Biểu 3.6,"Biểu 3.6: Tỷ trọng lao động chia theo nhóm giờ làm việc trong tuần, năm 2019",36,36,15,8,named,0,giờ | giờ | giờ | giờ | giờ | giờ | giờ | +
+lfs_2019,lfs_2019/25_bieu_3_7.csv,Biểu 3.7,"Biểu 3.7: Số giờ làm việc bình quân/tuần, năm 2019",36,36,12,4,named,0,Tổng số | Thành thị | Nông thôn | thành thị - nông thôn
+lfs_2019,lfs_2019/26_bieu_3_8.csv,Biểu 3.8,"Biểu 3.8: Tỷ trọng số người làm công ăn lương chia theo loại hợp đồng, năm 2019",37,37,20,3,named,0,Có hợp đồng | Thỏa thuận miệng Không có hợp đồng
+lfs_2019,lfs_2019/27_bieu_4_1.csv,Biểu 4.1,"Biểu 4.1: Cơ cấu lao động thất nghiệp theo nhóm tuổi, thành thị/nông thôn",38,38,15,5,named,0,
+lfs_2019,lfs_2019/28_bieu_4_2.csv,Biểu 4.2,"Biểu 4.2: Cơ cấu lao động thất nghiệp theo trình độ học vấn cao nhất đạt được,",39,39,12,4,named,0,Chung | Nam | Nữ
+lfs_2019,lfs_2019/29_bieu_4_3.csv,Biểu 4.3,"Biểu 4.3: Số lượng và cơ cấu lao động thiếu việc làm theo một số đặc trưng cơ bản,",40,40,16,7,named,0,người) | thị | thôn
+lfs_2019,lfs_2019/30_bieu_4_4.csv,Biểu 4.4,"Biểu 4.4: Tỷ lệ thất nghiệp trong độ tuổi lao động, năm 2019",42,42,31,5,named,0,Thành thị | Nông thôn | Nam | Nữ
+lfs_2019,lfs_2019/31_bieu_4_5.csv,Biểu 4.5,"Biểu 4.5: Tỷ lệ thiếu việc làm trong độ tuổi lao động, năm 2019",43,43,9,5,named,0,Thành thị | Nông thôn | Nam | Nữ
+lfs_2019,lfs_2019/32_bieu_4_6.csv,Biểu 4.6,Biểu 4.6: Số lượng và phân bố phần trăm của thanh niên thất nghiệp,44,44,9,7,named,0,số | số
+lfs_2019,lfs_2019/33_bieu_4_7.csv,Biểu 4.7,Biểu 4.7: So sánh tỷ lệ thất nghiệp thanh niên với tỷ lệ thất nghiệp của những người từ,44,44,10,6,named,0,Tổng số | Nam | Nữ | Tổng số | Nam | Nữ
+lfs_2019,lfs_2019/34_bieu_4_8.csv,Biểu 4.8,Biểu 4.8: Tỷ trọng của lao động tìm việc chia theo trình độ đào tạo,45,45,12,10,named,0,
+lfs_2019,lfs_2019/35_bieu_4_9.csv,Biểu 4.9,"Biểu 4.9: Tỷ trọng của lao động tìm việc chia theo phương thức tìm việc,",46,46,10,5,named,0,thị | thôn
+lfs_2019,lfs_2019/36_bieu_5_1.csv,Biểu 5.1,Biểu 5.1: Cơ cấu dân số không hoạt động kinh tế chia theo lý do không làm việc,48,48,23,6,named,1,số | Thành thị | Nông thôn | Nam | Nữ
+lfs_2019,lfs_2019/37_bieu_5_2.csv,Biểu 5.2,"Biểu 5.2: Số lượng và phân bố phần trăm thanh niên không hoạt động kinh tế, năm 2019",49,49,9,7,named,0,người) | số | số
+lfs_2019,lfs_2019/38_bieu_5_3.csv,Biểu 5.3,"Biểu 5.3: Cơ cấu dân số không hoạt động kinh tế chia theo trình độ đào tạo, năm 2019",49,49,12,4,named,0,Trình độ đào tạo | Tổng số | Nam | Nữ | % Nữ
+lfs_2019,lfs_2019/39_bieu_5_4.csv,Biểu 5.4,Biểu 5.4: Số lượng và phân bố phần trăm thanh niên hiện không hoạt động,50,50,9,7,named,0,số | số
+lfs_2019,lfs_2019/40_bieu_6_1.csv,Biểu 6.1,"Biểu 6.1: Số lượng và phân bố người di cư từ 15 tuổi trở lên, năm 2019",51,51,17,7,named,0,người) | số
+lfs_2019,lfs_2019/41_bieu_6_2.csv,Biểu 6.2,"Biểu 6.2: Số lượng và phân bố người di cư tham gia lực lượng lao động, năm 2019",52,52,17,7,named,0,
+lfs_2019,lfs_2019/42_bieu_6_3.csv,Biểu 6.3,"Biểu 6.3: Số lượng và phân bố người di cư có việc làm, năm 2019",53,53,17,7,named,0,người) | Tổng số Nam | Nữ Tổng số | Nam | Nữ
+lfs_2019,lfs_2019/43_bieu_6_4.csv,Biểu 6.4,"Biểu 6.4: Số lượng và phân bố người di cư thất nghiệp, năm 2019",54,54,17,7,named,0,số | số
+lfs_2019,lfs_2019/44_bieu_1.csv,Biểu 1,"Biểu 1: PHÂN BỐ DÂN SỐ TỪ 15 TUỔI TRỞ LÊN CHIA THEO GIỚI TÍNH, TÌNH TRẠNG HOẠT ĐỘNG KINH TẾ, NĂM 2019",57,66,216,12,named,0,số | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/45_bieu_2.csv,Biểu 2,"Biểu 2: CƠ CẤU DÂN SỐ TỪ 15 TUỔI TRỞ LÊN CHIA THEO TÌNH TRẠNG HOẠT ĐỘNG KINH TẾ, NĂM 2019",67,76,216,12,named,0,số | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/46_bieu_3.csv,Biểu 3,"Biểu 3: LỰC LƯỢNG LAO ĐỘNG TỪ 15 TUỔI TRỞ LÊN CHIA THEO QUÝ, NĂM 2019",77,78,27,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/47_bieu_4.csv,Biểu 4,"Biểu 4: TỶ LỆ THAM GIA LỰC LƯỢNG LAO ĐỘNG TỪ 15 TUỔI TRỞ LÊN, NĂM 2019",79,82,72,9,named,0,số | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/48_bieu_5.csv,Biểu 5,"Biểu 5: CƠ CẤU TUỔI CỦA LỰC LƯỢNG LAO ĐỘNG TỪ 15 TUỔI TRỞ LÊN, NĂM 2019",83,87,112,9,named,0,
+lfs_2019,lfs_2019/49_bieu_6.csv,Biểu 6,"Biểu 6: CƠ CẤU LỰC LƯỢNG LAO ĐỘNG TỪ 15 TUỔI TRỞ LÊN CHIA THEO TRÌNH ĐỘ CHUYÊN MÔN KỸ THUẬT, NĂM 2019",88,90,55,9,named,0,
+lfs_2019,lfs_2019/50_bieu_7.csv,Biểu 7,"Biểu 7: SỐ NGƯỜI CÓ VIỆC LÀM TỪ 15 TUỔI TRỞ LÊN CHIA THEO QUÝ, NĂM 2019",91,92,30,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/51_bieu_8.csv,Biểu 8,"Biểu 8: TỶ SỐ VIỆC LÀM TRÊN DÂN SỐ CỦA DÂN SỐ TỪ 15 TUỔI TRỞ LÊN, NĂM 2019",93,95,72,9,named,0,số | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/52_bieu_9.csv,Biểu 9,"Biểu 9: CƠ CẤU LAO ĐỘNG CÓ VIỆC LÀM TỪ 15 TUỔI TRỞ LÊN CHIA THEO TRÌNH ĐỘ CHUYÊN MÔN KỸ THUẬT, NĂM 2019",96,98,55,9,named,0,
+lfs_2019,lfs_2019/53_bieu_10.csv,Biểu 10,"Biểu 10: CƠ CẤU LAO ĐỘNG CÓ VIỆC LÀM TỪ 15 TUỔI TRỞ LÊN CHIA THEO NGHỀ NGHIỆP, NĂM 2019",99,103,99,9,named,0,số | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/54_bieu_11.csv,Biểu 11,"Biểu 11: CƠ CẤU LAO ĐỘNG CÓ VIỆC LÀM TỪ 15 TUỔI TRỞ LÊN CHIA THEO VỊ THẾ VIỆC LÀM, NĂM 2019",104,105,61,9,named,0,
+lfs_2019,lfs_2019/55_bieu_12.csv,Biểu 12,"Biểu 12: TIỀN LƯƠNG BÌNH QUÂN THÁNG TỪ CÔNG VIỆC CHÍNH CỦA LAO ĐỘNG LÀM CÔNG ĂN LƯƠNG TỪ 15 TUỔI TRỞ LÊN CHIA THEO VÙNG KINH TẾ - XÃ HỘI VÀ QUÝ, NĂM 2019",106,107,27,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/56_bieu_13.csv,Biểu 13,"Biểu 13: TIỀN LƯƠNG BÌNH QUÂN THÁNG TỪ CÔNG VIỆC CHÍNH CỦA LAO ĐỘNG LÀM CÔNG ĂN LƯƠNG TỪ 15 TUỔI TRỞ LÊN CHIA THEO KHU VỰC KINH TẾ VÀ QUÝ, NĂM 2019",108,110,44,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/57_bieu_14.csv,Biểu 14,"Biểu 14: TIỀN LƯƠNG BÌNH QUÂN THÁNG TỪ CÔNG VIỆC CHÍNH CỦA LAO ĐỘNG LÀM CÔNG ĂN LƯƠNG TỪ 15 TUỔI TRỞ LÊN CHIA THEO LOẠI HÌNH KINH TẾ VÀ QUÝ, NĂM 2019",111,113,67,12,named,3,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/58_bieu_15.csv,Biểu 15,"Biểu 15: THU NHẬP TỪ VIỆC LÀM BÌNH QUÂN/THÁNG CỦA LAO ĐỘNG LÀM CÔNG ĂN LƯƠNG TỪ 15 TUỔI TRỞ LÊN, NĂM 2019",114,116,72,9,named,0,số | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/59_bieu_16.csv,Biểu 16,"Biểu 16: SỐ GIỜ LÀM VIỆC BÌNH QUÂN/TUẦN CỦA LAO ĐỘNG TỪ 15 TUỔI TRỞ LÊN CHIA THEO VÙNG KINH TẾ - XÃ HỘI VÀ QUÝ, NĂM 2019",117,118,27,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/60_bieu_17.csv,Biểu 17,"Biểu 17: SỐ GIỜ LÀM VIỆC BÌNH QUÂN/TUẦN CỦA LAO ĐỘNG TỪ 15 TUỔI TRỞ LÊN CHIA THEO KHU VỰC KINH TẾ VÀ QUÝ, NĂM 2019",119,121,44,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/61_bieu_18.csv,Biểu 18,"Biểu 18: SỐ GIỜ LÀM VIỆC BÌNH QUÂN/TUẦN CỦA LAO ĐỘNG TỪ 15 TUỔI TRỞ LÊN CHIA THEO LOẠI HÌNH KINH TẾ VÀ QUÝ, NĂM 2019",122,124,66,12,named,2,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/62_bieu_19.csv,Biểu 19,"Biểu 19: SỐ GIỜ LÀM VIỆC BÌNH QUÂN/TUẦN CỦA LAO ĐỘNG CÓ VIỆC LÀM TỪ 15 TUỔI TRỞ LÊN, NĂM 2019",125,127,72,9,named,0,số | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/63_bieu_20.csv,Biểu 20,"Biểu 20: TỶ TRỌNG LAO ĐỘNG CÓ VIỆC LÀM CHIA THEO NHÓM GIỜ LÀM VIỆC TRONG TUẦN, NĂM 2019",128,137,216,9,named,0,số | giờ | giờ | giờ | giờ | giờ | giờ
+lfs_2019,lfs_2019/64_bieu_21.csv,Biểu 21,"Biểu 21: LAO ĐỘNG THIẾU VIỆC LÀM TỪ 15 TUỔI TRỞ LÊN CHIA THEO QUÝ, NĂM 2019",138,139,27,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/65_bieu_22.csv,Biểu 22,"Biểu 22: LAO ĐỘNG THIẾU VIỆC LÀM TRONG TUỔI LAO ĐỘNG CHIA THEO QUÝ, NĂM 2019",140,141,27,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/66_bieu_23.csv,Biểu 23,"Biểu 23: TỶ LỆ THIẾU VIỆC LÀM CỦA LAO ĐỘNG TỪ 15 TUỔI TRỞ LÊN, NĂM 2019",142,144,72,9,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/67_bieu_24.csv,Biểu 24,"Biểu 24: TỶ LỆ THIẾU VIỆC LÀM CỦA LAO ĐỘNG TRONG TUỔI LAO ĐỘNG, NĂM 2019",145,147,72,9,named,0,số | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/68_bieu_25.csv,Biểu 25,"Biểu 25: LAO ĐỘNG THẤT NGHIỆP TỪ 15 TUỔI TRỞ LÊN CHIA THEO QUÝ, NĂM 2019",148,149,27,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/69_bieu_26.csv,Biểu 26,"Biểu 26: LAO ĐỘNG THẤT NGHIỆP TRONG ĐỘ TUỔI LAO ĐỘNG CHIA THEO QUÝ, NĂM 2019",150,151,27,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/70_bieu_27.csv,Biểu 27,"Biểu 27: CƠ CẤU TUỔI CỦA LAO ĐỘNG THẤT NGHIỆP TỪ 15 TUỔI TRỞ LÊN, NĂM 2019",152,156,110,9,named,0,
+lfs_2019,lfs_2019/71_bieu_28.csv,Biểu 28,"Biểu 28: LAO ĐỘNG THẤT NGHIỆP TỪ 15-24 TUỔI (THANH NIÊN) CHIA THEO QUÝ, NĂM 2019",157,158,27,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/72_bieu_29.csv,Biểu 29,"Biểu 29: TỶ LỆ THẤT NGHIỆP CỦA LAO ĐỘNG TỪ 15 TUỔI TRỞ LÊN, NĂM 2019",159,162,72,9,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/73_bieu_30.csv,Biểu 30,"Biểu 30: TỶ LỆ THẤT NGHIỆP CỦA LAO ĐỘNG TRONG TUỔI LAO ĐỘNG, NĂM 2019",163,166,72,9,named,0,số | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/74_bieu_31.csv,Biểu 31,"Biểu 31: TỶ LỆ THẤT NGHIỆP CỦA LAO ĐỘNG TỪ 15 TUỔI TRỞ LÊN CHIA THEO NHÓM TUỔI, NĂM 2019",167,171,111,9,named,0,
+lfs_2019,lfs_2019/75_bieu_32.csv,Biểu 32,"Biểu 32: TỶ TRỌNG CỦA LAO ĐỘNG TÌM VIỆC TỪ 15 TUỔI TRỞ LÊN THEO CÁC PHƯƠNG THỨC TÌM VIỆC, NĂM 2019",172,176,92,9,named,0,
+lfs_2019,lfs_2019/76_bieu_33.csv,Biểu 33,"Biểu 33: PHÂN BỐ DÂN SỐ KHÔNG HOẠT ĐỘNG KINH TẾ TỪ 15 TUỔI TRỞ LÊN CHIA THEO QUÝ, NĂM 2019",177,178,27,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_2019,lfs_2019/77_bieu_34.csv,Biểu 34,"Biểu 34: CƠ CẤU TUỔI CỦA DÂN SỐ KHÔNG HOẠT ĐỘNG KINH TẾ TỪ 15 TUỔI TRỞ LÊN, NĂM 2019",179,183,110,9,named,0,
+lfs_2019,lfs_2019/78_phu_luc_1.csv,Phụ lục 1,Phụ lục 1: PHÂN BỔ PHẠM VI ĐIỀU TRA MẪU CHI TIẾT Số địa bàn điều Số hộ đã điều tra/năm Mã tra/tháng Đơn vị hành chính số Tổng Thành Nông Tổng Thành Nông,196,197,72,6,named,0,số | thị | thôn | số | thị | thôn
+lfs_q4_2018,lfs_q4_2018/01_chi_tieu_chu_yeu.csv,Chỉ tiêu chủ yếu,"Một số chỉ tiêu chủ yếu của thị trường lao động, theo quý năm 2018",7,8,73,4,named,0,năm 2018 | năm 2018 | năm 2018 | năm 2018
+lfs_q4_2018,lfs_q4_2018/02_bieu_1.csv,Biểu 1,Biểu 1: Tỷ trọng lực lượng lao động và tỷ lệ tham gia lực lượng lao động,9,9,13,7,named,0,Chung | Nam | Nữ | % Nữ Chung Nam | Nữ
+lfs_q4_2018,lfs_q4_2018/03_bieu_2.csv,Biểu 2,Biểu 2: Tỷ trọng lao động có việc làm và tỷ số việc làm trên dân số theo thành,11,11,12,7,named,0,Chung | Nam | Nữ | % Nữ | Chung Nam | Nữ
+lfs_q4_2018,lfs_q4_2018/04_bieu_3.csv,Biểu 3,Biểu 3: Phân bố phần trăm lao động có việc làm theo nhóm ngành kinh tế và khu,12,12,6,6,named,0,
+lfs_q4_2018,lfs_q4_2018/05_bieu_4.csv,Biểu 4,Biểu 4: Phần trăm lao động có việc làm theo các tiêu chí tự đánh giá về công việc,14,14,11,5,named,0,quốc | thị | thôn
+lfs_q4_2018,lfs_q4_2018/06_bieu_5.csv,Biểu 5,Biểu 5: Số lao động thiếu việc làm và,15,16,12,8,named,0,1/2018 | 2/2018 | 3/2018 | 4/2018 | 1/2018 | 2/2018
+lfs_q4_2018,lfs_q4_2018/07_bieu_7.csv,Biểu 7,Biểu 7: Số lao động thất nghiệp 15+ theo quý năm 2018,17,17,13,4,named,0,1/2018 | 2/2018 | 3/2018 | 4/2018
+lfs_q4_2018,lfs_q4_2018/08_bieu_8.csv,Biểu 8,Biểu 8: Tỷ lệ thất nghiệp của thanh niên và lao động 25+,17,18,5,8,named,0,1/2018 | 2/2018 | 2/2018 | 8Quý
+lfs_q4_2018,lfs_q4_2018/09_bieu_9.csv,Biểu 9,Biểu 9: Tỷ lệ thất nghiệp của thanh niên đã qua đào tạo CMKT từ 3 tháng trở,18,18,5,5,named,0,Trình độ CMKT | Toàn quốc | Nam | Nữ | Thành thị | Nông thôn
+lfs_q4_2018,lfs_q4_2018/10_bieu_10.csv,Biểu 10,Biểu 10: Phân bổ phần trăm dân số 15+ theo tình trạng hoạt động kinh tế hiện,19,19,10,3,named,0,động | lao động
+lfs_q4_2018,lfs_q4_2018/11_bieu_1_p21.csv,Biểu 1,"Biểu 1: DÂN SỐ TỪ 15 TUỔI TRỞ LÊN CHIA THEO GIỚI TÍNH, THÀNH THỊ/NÔNG THÔN VÀ NHÓM TUỔI",21,21,36,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_q4_2018,lfs_q4_2018/12_bieu_2_p22.csv,Biểu 2,"Biểu 2: LỰC LƯỢNG LAO ĐỘNG TỪ 15 TUỔI TRỞ LÊN CHIA THEO GIỚI TÍNH, THÀNH THỊ/NÔNG THÔN VÀ NHÓM TUỔI",22,22,36,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_q4_2018,lfs_q4_2018/13_bieu_3_p23.csv,Biểu 3,"Biểu 3: LỰC LƯỢNG LAO ĐỘNG TỪ 15 TUỔI TRỞ LÊN CHIA THEO GIỚI TÍNH, THÀNH THỊ/NÔNG THÔN VÀ VÙNG KINH TẾ - XÃ HỘI",23,23,27,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_q4_2018,lfs_q4_2018/14_bieu_4_p24.csv,Biểu 4,"Biểu 4: LỰC LƯỢNG LAO ĐỘNG TỪ 15 TUỔI TRỞ LÊN CHIA THEO GIỚI TÍNH, THÀNH THỊ/NÔNG THÔN VÀ TRÌNH ĐỘ CMKT",24,24,21,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_q4_2018,lfs_q4_2018/15_bieu_5_p25.csv,Biểu 5,"Biểu 5: LAO ĐỘNG CÓ VIỆC LÀM TỪ 15 TUỔI TRỞ LÊN CHIA THEO GIỚI TÍNH, THÀNH THỊ/NÔNG THÔN VÀ VÙNG KINH TẾ - XÃ HỘI",25,25,27,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_q4_2018,lfs_q4_2018/16_bieu_6.csv,Biểu 6,"Biểu 6: LAO ĐỘNG CÓ VIỆC LÀM TỪ 15 TUỔI TRỞ LÊN CHIA THEO GIỚI TÍNH, THÀNH THỊ/NÔNG THÔN VÀ TRÌNH ĐỘ CHUYÊN MÔN KỸ THUẬT",26,26,21,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_q4_2018,lfs_q4_2018/17_bieu_7_p27.csv,Biểu 7,"Biểu 7: LAO ĐỘNG CÓ VIỆC LÀM TỪ 15 TUỔI TRỞ LÊN CHIA THEO GIỚI TÍNH, THÀNH THỊ/NÔNG THÔN VÀ LOẠI HÌNH KINH TẾ",27,27,15,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_q4_2018,lfs_q4_2018/18_bieu_8_p28.csv,Biểu 8,"Biểu 8: LAO ĐỘNG CÓ VIỆC LÀM TỪ 15 TUỔI TRỞ LÊN CHIA THEO GIỚI TÍNH, THÀNH THỊ/NÔNG THÔN VÀ VỊ THẾ VIỆC LÀM",28,28,21,12,named,2,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_q4_2018,lfs_q4_2018/19_bieu_9_p29.csv,Biểu 9,"Biểu 9: LAO ĐỘNG CÓ VIỆC LÀM TỪ 15 TUỔI TRỞ LÊN CHIA THEO GIỚI TÍNH, THÀNH THỊ/NÔNG THÔN VÀ NHÓM NGHỀ NGHIỆP",29,29,38,12,named,0,
+lfs_q4_2018,lfs_q4_2018/20_bieu_10_p30.csv,Biểu 10,"Biểu 10: LAO ĐỘNG CÓ VIỆC LÀM TỪ 15 TUỔI TRỞ LÊN CHIA THEO GIỚI TÍNH, THÀNH THỊ/NÔNG THÔN VÀ NHÓM NGÀNH KINH TẾ",30,32,78,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_q4_2018,lfs_q4_2018/21_bieu_11.csv,Biểu 11,"Biểu 11: LƯƠNG BÌNH QUÂN THÁNG CỦA LAO ĐỘNG LÀM CÔNG ĂN LƯƠNG TỪ 15 TUỔI TRỞ LÊN CHIA THEO GIỚI TÍNH, THÀNH THỊ/NÔNG THÔN VÀ VÙNG KINH TẾ - XÃ HỘI",33,33,27,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_q4_2018,lfs_q4_2018/22_bieu_12.csv,Biểu 12,"Biểu 12: LƯƠNG BÌNH QUÂN THÁNG CỦA LAO ĐỘNG LÀM CÔNG ĂN LƯƠNG TỪ 15 TUỔI TRỞ LÊN CHIA THEO GIỚI TÍNH, THÀNH THỊ/NÔNG THÔN VÀ TRÌNH ĐỘ CHUYÊN MÔN KỸ THUẬT",34,34,19,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_q4_2018,lfs_q4_2018/23_bieu_13.csv,Biểu 13,"Biểu 13: LƯƠNG BÌNH QUÂN THÁNG CỦA LAO ĐỘNG LÀM CÔNG ĂN LƯƠNG TỪ 15 TUỔI TRỞ LÊN CHIA THEO GIỚI TÍNH, THÀNH THỊ/NÔNG THÔN, LOẠI HÌNH KINH TẾ VÀ KHU VỰC KINH TẾ",35,35,24,12,named,0,kinh tế | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_q4_2018,lfs_q4_2018/24_bieu_14.csv,Biểu 14,"Biểu 14: LAO ĐỘNG THIẾU VIỆC LÀM TỪ 15 TUỔI TRỞ LÊN CHIA THEO GIỚI TÍNH, THÀNH THỊ/NÔNG THÔN VÀ VÙNG KINH TẾ - XÃ HỘI",36,36,28,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_q4_2018,lfs_q4_2018/25_bieu_15.csv,Biểu 15,"Biểu 15: LAO ĐỘNG THIẾU VIỆC LÀM TỪ 15 TUỔI TRỞ LÊN CHIA THEO GIỚI TÍNH, THÀNH THỊ/NÔNG THÔN, LOẠI HÌNH KINH TẾ VÀ KHU VỰC KINH TẾ",37,37,30,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_q4_2018,lfs_q4_2018/26_bieu_16.csv,Biểu 16,"Biểu 16: LAO ĐỘNG THẤT NGHIỆP TỪ 15 TUỔI TRỞ LÊN CHIA THEO GIỚI TÍNH, THÀNH THỊ/NÔNG THÔN VÀ VÙNG KINH TẾ - XÃ HỘI",38,38,27,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_q4_2018,lfs_q4_2018/27_bieu_17.csv,Biểu 17,"Biểu 17: LAO ĐỘNG THẤT NGHIỆP TỪ 15 TUỔI TRỞ LÊN CHIA THEO GIỚI TÍNH, THÀNH THỊ/NÔNG THÔN VÀ TRÌNH ĐỘ CHUYÊN MÔN KỸ THUẬT",39,39,21,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_q4_2018,lfs_q4_2018/28_bieu_18.csv,Biểu 18,"Biểu 18: LAO ĐỘNG THẤT NGHIỆP TỪ 15 TUỔI TRỞ LÊN CHIA THEO GIỚI TÍNH, THÀNH THỊ/NÔNG THÔN VÀ NHÓM TUỔI",40,40,36,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
+lfs_q4_2018,lfs_q4_2018/29_bieu_19.csv,Biểu 19,Biểu 19: TÌNH TRẠNG HOẠT ĐỘNG KINH TẾ CỦA THANH NIÊN (TỪ 15-24 TUỔI) CHIA THEO GIỚI TÍNH VÀ THÀNH THỊ/NÔNG THÔN Quý 1 năm 2018 Quý 2 năm 2018 Quý 3 năm 2018 Quý 4 năm 2018 Phân tổ,41,41,16,12,named,0,Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ | Chung | Nam | Nữ
